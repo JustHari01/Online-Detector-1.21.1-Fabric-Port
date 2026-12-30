@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "online_detector",
+  "version": "${version}",
+  "name": "Online Detector (UNOFFICIAL)",
+  "description": "Online Detector is a Mod that adds Blocks, that allow you to detect if a Player is online.",
+  "authors": [
+    "andrew0030"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Online-Detector-1.21.1-Fabric-Port"
+  },
+  "license": "LGPL-3.0-only",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "andrews.online_detector.OnlineDetector"
+    ],
+    "modmenu": [
+      "andrews.online_detector.config.ModMenuConfig"
+    ],
+    "client": [
+      {
+        "value": "andrews.online_detector.util.ODClientInit"
+      }
+    ]
+  },
+  "mixins": [
+    "online_detector.mixins.json"
+  ],
+  "accessWidener": "online_detector.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cloth-config2": ">=15.0.140"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}

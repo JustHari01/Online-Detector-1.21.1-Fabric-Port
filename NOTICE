@@ -1,0 +1,5 @@
+Online Detector by andrew0030, LGPL-3.0-only
+https://github.com/andrew0030/OnlineDetector/tree/906f52c8146a8e8231e32b7e4182397c765aa22f
+Modified 2026-12-31 by JustHari01 for Fabric 1.21.1. Changes include networking,
+block interaction, rendering, data serialization, recipes and build tooling.
+https://github.com/JustHari01/Online-Detector-1.21.1-Fabric-Port
